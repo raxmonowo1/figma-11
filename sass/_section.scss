@@ -1,0 +1,245 @@
+.sectionwan{
+ padding: 1px 190px;
+    .boxes{
+        display: flex;
+        gap: 122px;
+padding: 33px 44px;
+box-shadow: 4px 1px 22px 2px #6652DA1A;
+border-radius: 15px;
+    }
+    .box{
+        display: flex;
+        align-items: center;
+        gap: 16px;
+    }
+    h3{
+font-weight: 600;
+font-size: 22px;
+line-height: 100%;
+letter-spacing: 0%;
+text-transform: capitalize;
+
+    }
+}
+.sectiontu{
+    padding: 100px 120px;
+    h3{
+        color: #3D3D3D;
+font-weight: 600;
+font-size: 24px;
+line-height: 100%;
+letter-spacing: 0%;
+text-transform: capitalize;
+text-align: center;
+    }
+    .box{
+        display: flex;
+        align-items: center;
+        gap: 135px;
+       padding: 77px 1px;
+    }
+}
+.sectionthri{
+    padding: 33px 190px;
+    .boxes{
+display: flex;
+gap: 24px;
+padding: 50px 20px;
+    }
+    h1{
+font-weight: 700;
+font-size: 38px;
+line-height: 100%;
+letter-spacing: 0%;
+text-transform: capitalize;
+text-align: center;
+    }
+    .box{
+        padding: 30px 40px;
+        text-align: center;
+        box-shadow: 0px 2px 20px 0px #1F1F3308;
+        border-radius: 20px;
+ 
+    }
+    .box:hover{
+      background: #F99462;
+      color: white;
+    }
+    h3{
+font-weight: 600;
+font-size: 20px;
+line-height: 100%;
+letter-spacing: 0%;
+text-transform: capitalize;
+
+    }
+   
+}
+.sectionfo{
+    padding: 62px 160px;
+    h1{
+font-weight: 700;
+font-size: 38px;
+line-height: 100%;
+letter-spacing: 0%;
+text-transform: capitalize;
+text-align: center;
+    }
+    .boxes{
+        display: flex;
+        gap: 54px;
+        padding: 50px 1px;
+    }
+    button{
+        padding: 12px 26px;
+       background: #B6A9FF26;
+color: #6652DA;
+border: none;
+border-radius: 5px;
+
+font-weight: 600;
+font-size: 20px;
+line-height: 100%;
+letter-spacing: 0%;
+text-transform: capitalize;
+
+    }
+    .btn{
+        text-align: center;
+    }
+    .nm{
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+    .box{
+        box-shadow: 0px 8px 24px 0px #1F1F330F;
+border-radius: 5px;
+    }
+    .box1{
+        padding: 15px 20px;
+    }
+    p{
+font-weight: 600;
+font-size: 22px;
+line-height: 100%;
+letter-spacing: 0%;
+
+    }
+    .b{
+        display: flex;
+        gap: 120px;
+    }
+    h5{
+font-weight: 500;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #3D3D3DCC;
+    }
+}
+.sectionsix{
+    padding: 80px 160px;
+    display: flex;
+    align-items: center;
+    gap: 80px;
+     h1{
+font-weight: 800;
+font-size: 38px;
+line-height: 60px;
+letter-spacing: 0%;
+text-transform: capitalize;
+
+    }
+    strong{
+        color: #FE7244;
+    }
+    p{
+font-weight: 400;
+font-size: 20px;
+line-height: 32px;
+letter-spacing: 0%;
+color: #4E4D56;
+    }
+    button{
+        padding: 19px 40px;
+        background: #6347EB;
+border-radius: 12px;
+border: none;
+color: white;
+
+font-weight: 600;
+font-size: 20px;
+line-height: 100%;
+letter-spacing: 0px;
+text-align: center;
+
+    }
+}
+.sectionsev{
+   padding: 50px 120px;
+    .box{
+        align-items: center;
+        display: flex;
+        padding: 28px 12px;
+        box-shadow: 0px 8px 24px 0px #1F1F330F;
+border-radius: 10px;
+    }
+    .boxes{
+        display: flex;
+        gap: 20px;
+        padding: 50px 50px;
+    }
+    .mn{
+        display: flex;
+        gap: 72px;
+    }
+     h1{
+font-weight: 800;
+font-size: 38px;
+line-height: 60px;
+letter-spacing: 0%;
+text-transform: capitalize;
+text-align: center;
+    }
+    strong{
+        color: #FE7244;
+    }
+    p{
+font-weight: 500;
+font-size: 20px;
+line-height: 100%;
+letter-spacing: 0%;
+
+    }
+}
+.sectionfin{
+    padding: 130px 140px;
+    padding-left: 900px;
+    background-image: url("./img/fon.png");
+    width: 100%;
+    background-size: cover;
+    background-repeat: no-repeat;
+background-position: center;
+h1{
+font-weight: 600;
+font-size: 38px;
+line-height: 100%;
+letter-spacing: 0%;
+
+}
+ button{
+        padding: 19px 40px;
+        background: #6347EB;
+border-radius: 12px;
+border: none;
+color: white;
+
+font-weight: 600;
+font-size: 20px;
+line-height: 100%;
+letter-spacing: 0px;
+text-align: center;
+
+    }
+}
